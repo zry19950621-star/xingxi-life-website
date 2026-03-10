@@ -1,0 +1,37 @@
+<svg width="1400" height="420" viewBox="0 0 1400 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveBlue" x1="60" y1="68" x2="648" y2="336" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDE8FF"/>
+      <stop offset="0.52" stop-color="#2D84FF"/>
+      <stop offset="1" stop-color="#2B49EF"/>
+    </linearGradient>
+    <linearGradient id="wavePeak" x1="690" y1="0" x2="690" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DFF6FF"/>
+      <stop offset="1" stop-color="#9EB9FF"/>
+    </linearGradient>
+    <linearGradient id="waveTeal" x1="894" y1="120" x2="1324" y2="366" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48D8FF"/>
+      <stop offset="1" stop-color="#0D8DFF"/>
+    </linearGradient>
+    <linearGradient id="waveOrange" x1="836" y1="264" x2="1220" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFC08A"/>
+      <stop offset="1" stop-color="#FF7E27"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M5 336C118 336 142 76 324 76C436 76 514 232 624 232C722 232 824 126 933 126C1118 126 1189 336 1395 336H5Z" fill="#C5EAFB" opacity="0.16"/>
+  <path d="M6 336C136 336 150 52 349 52C463 52 558 232 665 232C771 232 852 68 960 68C1108 68 1205 336 1395 336H6Z" fill="url(#waveBlue)"/>
+  <path d="M512 332C571 332 629 5 773 5C897 5 946 332 946 332H512Z" fill="url(#wavePeak)" opacity="0.92"/>
+  <path d="M785 336C884 336 965 120 1123 120C1211 120 1262 336 1395 336H785Z" fill="url(#waveTeal)"/>
+  <path d="M0 336H1396C1250 336 1166 404 1063 404C956 404 920 336 812 336C715 336 664 401 527 401C390 401 365 336 254 336C156 336 109 369 0 336Z" fill="#2B9BFF"/>
+  <path d="M735 336H1395C1270 336 1193 391 1078 391C986 391 923 336 839 336C796 336 767 346 735 336Z" fill="url(#waveOrange)"/>
+
+  <path d="M236 136C252 96 259 87 264 68C270 91 276 102 297 120C275 126 263 134 249 159C246 147 241 141 236 136Z" fill="white"/>
+
+  <text x="330" y="220" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="154" font-weight="700" letter-spacing="-4">
+    Rivus
+  </text>
+  <text x="610" y="376" fill="#061018" font-family="Arial, Helvetica, sans-serif" font-size="134" font-weight="800" letter-spacing="-4">
+    Shield
+  </text>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="favBlue" x1="32" y1="40" x2="170" y2="168" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDE8FF"/>
+      <stop offset="0.56" stop-color="#2D84FF"/>
+      <stop offset="1" stop-color="#2B49EF"/>
+    </linearGradient>
+    <linearGradient id="favPeak" x1="150" y1="24" x2="150" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E3F8FF"/>
+      <stop offset="1" stop-color="#9BB8FF"/>
+    </linearGradient>
+    <linearGradient id="favOrange" x1="126" y1="164" x2="222" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFC08A"/>
+      <stop offset="1" stop-color="#FF7E27"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#F8FBFF"/>
+  <path d="M20 170C56 170 63 52 114 52C145 52 171 112 201 112C230 112 247 170 236 170H20Z" fill="url(#favBlue)"/>
+  <path d="M94 172C107 172 128 24 154 24C178 24 193 172 193 172H94Z" fill="url(#favPeak)"/>
+  <path d="M18 170H238C210 170 192 206 160 206C135 206 121 170 92 170C68 170 51 188 18 170Z" fill="#2B9BFF"/>
+  <path d="M120 170H238C208 170 191 208 163 208C145 208 132 186 120 170Z" fill="url(#favOrange)"/>
+</svg>

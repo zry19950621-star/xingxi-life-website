@@ -1,0 +1,29 @@
+<svg width="1600" height="960" viewBox="0 0 1600 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tcBg" x1="72" y1="24" x2="1480" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF8FF"/>
+      <stop offset="1" stop-color="#D9F1FF"/>
+    </linearGradient>
+    <linearGradient id="tcAccent" x1="992" y1="134" x2="1466" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4AD5FF"/>
+      <stop offset="1" stop-color="#0077C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="960" rx="72" fill="url(#tcBg)"/>
+  <circle cx="1280" cy="214" r="184" fill="#DDF3FF"/>
+  <circle cx="250" cy="760" r="226" fill="#D5EEFF"/>
+  <path d="M846 170C1000 115 1148 194 1235 306C1314 408 1332 595 1251 713C1162 840 953 851 810 779C699 723 631 609 633 489C635 334 712 218 846 170Z" fill="url(#tcAccent)"/>
+  <path d="M0 814C167 694 427 630 658 651C872 670 1089 774 1600 735V960H0V814Z" fill="#95D9FF" opacity="0.74"/>
+  <rect x="196" y="230" width="338" height="366" rx="42" fill="white" opacity="0.92"/>
+  <circle cx="305" cy="350" r="36" fill="#E6F4FF"/>
+  <circle cx="414" cy="350" r="36" fill="#D9EDFF"/>
+  <circle cx="360" cy="448" r="112" fill="#E5F5FF"/>
+  <path d="M302 474C338 440 392 418 445 422C427 473 389 510 336 528L302 474Z" fill="#FF9140"/>
+  <path d="M1038 349L1086 445L1190 460L1114 532L1136 636L1038 586L941 636L962 532L887 460L990 445L1038 349Z" fill="white" opacity="0.9"/>
+  <text x="112" y="168" fill="#004B83" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="700">
+    充实生活
+  </text>
+  <text x="112" y="250" fill="#2A77B0" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="500">
+    医护护航旅行 / 社交活动 / 圈层回馈
+  </text>
+</svg>

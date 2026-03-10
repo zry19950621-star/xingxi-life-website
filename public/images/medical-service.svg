@@ -1,0 +1,29 @@
+<svg width="1600" height="960" viewBox="0 0 1600 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="msBg" x1="96" y1="40" x2="1432" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF7FF"/>
+      <stop offset="1" stop-color="#C0DEFF"/>
+    </linearGradient>
+    <linearGradient id="msAccent" x1="1030" y1="140" x2="1424" y2="718" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38C6FF"/>
+      <stop offset="1" stop-color="#0047AB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="960" rx="72" fill="url(#msBg)"/>
+  <circle cx="1260" cy="210" r="170" fill="#D7EEFF"/>
+  <circle cx="260" cy="738" r="230" fill="#DCEFFF"/>
+  <path d="M858 170C1010 126 1176 205 1247 333C1306 440 1309 598 1231 692C1159 778 993 818 850 778C731 745 666 651 666 548C665 390 719 208 858 170Z" fill="url(#msAccent)"/>
+  <path d="M0 800C181 669 468 594 760 624C1001 649 1231 748 1600 735V960H0V800Z" fill="#8DCBFF" opacity="0.74"/>
+  <rect x="214" y="215" width="292" height="410" rx="44" fill="white" opacity="0.92"/>
+  <circle cx="360" cy="332" r="72" fill="#E6F4FF"/>
+  <path d="M360 286V378" stroke="#0D8DFF" stroke-width="28" stroke-linecap="round"/>
+  <path d="M314 332H406" stroke="#0D8DFF" stroke-width="28" stroke-linecap="round"/>
+  <path d="M905 414H1119" stroke="white" stroke-width="30" stroke-linecap="round"/>
+  <path d="M1012 307V521" stroke="white" stroke-width="30" stroke-linecap="round"/>
+  <text x="112" y="168" fill="#003C93" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="700">
+    寻医问药
+  </text>
+  <text x="112" y="250" fill="#2D6AC6" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="500">
+    专家对接 / 陪诊陪护 / 监测联动
+  </text>
+</svg>

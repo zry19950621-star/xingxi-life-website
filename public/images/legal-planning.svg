@@ -1,0 +1,28 @@
+<svg width="1600" height="960" viewBox="0 0 1600 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lgBg" x1="80" y1="40" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EC"/>
+      <stop offset="1" stop-color="#FFD6A8"/>
+    </linearGradient>
+    <linearGradient id="lgAccent" x1="1000" y1="180" x2="1420" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E5DFF"/>
+      <stop offset="1" stop-color="#002A77"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="960" rx="72" fill="url(#lgBg)"/>
+  <circle cx="1320" cy="220" r="190" fill="#FFF1DF"/>
+  <circle cx="250" cy="760" r="220" fill="#FFE2BF"/>
+  <path d="M890 170C1034 122 1162 210 1228 296C1283 370 1286 521 1227 610C1166 702 1027 756 887 721C782 695 722 608 717 509C709 374 757 218 890 170Z" fill="url(#lgAccent)" opacity="0.94"/>
+  <path d="M204 654C348 530 585 521 767 569C914 608 986 705 1110 760H1600V960H0V831C75 795 131 718 204 654Z" fill="#FFB570" opacity="0.72"/>
+  <rect x="272" y="246" width="212" height="258" rx="30" fill="white" opacity="0.9"/>
+  <rect x="333" y="308" width="90" height="32" rx="16" fill="#FF8B2B"/>
+  <rect x="319" y="354" width="118" height="118" rx="20" fill="#FFE7C4"/>
+  <path d="M985 314L1107 436" stroke="white" stroke-width="28" stroke-linecap="round"/>
+  <path d="M925 374H1167" stroke="white" stroke-width="28" stroke-linecap="round"/>
+  <text x="112" y="168" fill="#A24C00" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="700">
+    法律保障
+  </text>
+  <text x="112" y="250" fill="#C66A12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="500">
+    资产规划 / 意定监护 / 长期安排
+  </text>
+</svg>

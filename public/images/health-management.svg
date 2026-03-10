@@ -1,0 +1,29 @@
+<svg width="1600" height="960" viewBox="0 0 1600 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hmBg" x1="96" y1="24" x2="1506" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EE"/>
+      <stop offset="1" stop-color="#FFD3A6"/>
+    </linearGradient>
+    <linearGradient id="hmAccent" x1="980" y1="140" x2="1440" y2="782" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB164"/>
+      <stop offset="1" stop-color="#FF6B00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="960" rx="72" fill="url(#hmBg)"/>
+  <circle cx="1310" cy="208" r="190" fill="#FFE8CF"/>
+  <circle cx="250" cy="742" r="224" fill="#FFE2C3"/>
+  <path d="M848 169C1003 118 1140 201 1224 310C1306 414 1320 606 1231 711C1138 824 961 844 825 787C708 738 642 634 642 515C642 364 710 214 848 169Z" fill="url(#hmAccent)"/>
+  <path d="M0 814C204 684 452 636 664 659C913 686 1111 784 1600 735V960H0V814Z" fill="#FFB16B" opacity="0.72"/>
+  <rect x="202" y="232" width="318" height="352" rx="42" fill="white" opacity="0.92"/>
+  <path d="M312 484C334 397 390 348 470 326C454 409 419 478 356 524L312 484Z" fill="#FF8B2B"/>
+  <path d="M288 420C330 447 362 488 386 548C302 539 248 507 215 446L288 420Z" fill="#FFB164"/>
+  <circle cx="1042" cy="408" r="88" fill="white" opacity="0.18"/>
+  <path d="M975 418H1109" stroke="white" stroke-width="26" stroke-linecap="round"/>
+  <path d="M1014 373C1047 399 1069 432 1080 472" stroke="white" stroke-width="26" stroke-linecap="round"/>
+  <text x="112" y="168" fill="#A24C00" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="700">
+    日常调理
+  </text>
+  <text x="112" y="250" fill="#C66A12" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="500">
+    营养学 / 康复理疗 / 日常建议
+  </text>
+</svg>

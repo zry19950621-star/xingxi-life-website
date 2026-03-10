@@ -1,0 +1,27 @@
+<svg width="1600" height="960" viewBox="0 0 1600 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hcBg" x1="72" y1="24" x2="1450" y2="948" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1F8FF"/>
+      <stop offset="1" stop-color="#D7E9FF"/>
+    </linearGradient>
+    <linearGradient id="hcAccent" x1="1014" y1="140" x2="1428" y2="758" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#56C8FF"/>
+      <stop offset="1" stop-color="#0050BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="960" rx="72" fill="url(#hcBg)"/>
+  <circle cx="1276" cy="210" r="178" fill="#E4F1FF"/>
+  <circle cx="252" cy="748" r="226" fill="#DBEDFF"/>
+  <path d="M858 170C1012 121 1172 211 1250 332C1321 443 1321 611 1248 712C1163 830 969 843 825 779C702 725 634 608 640 487C648 336 718 215 858 170Z" fill="url(#hcAccent)"/>
+  <path d="M0 804C178 680 430 626 657 649C892 673 1089 773 1600 735V960H0V804Z" fill="#8BCBFF" opacity="0.7"/>
+  <rect x="194" y="230" width="344" height="368" rx="42" fill="white" opacity="0.92"/>
+  <path d="M262 407L368 318L470 407V525C470 538 459 548 445 548H287C273 548 262 538 262 525V407Z" fill="#DFF0FF"/>
+  <path d="M328 548V458H406V548" stroke="#0D8DFF" stroke-width="24" stroke-linejoin="round"/>
+  <path d="M262 408L368 318L470 408" stroke="#0D8DFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="168" fill="#003C93" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="700">
+    居家养老
+  </text>
+  <text x="112" y="250" fill="#2D6AC6" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="42" font-weight="500">
+    家政护理 / 上门服务 / 跑腿接送
+  </text>
+</svg>
